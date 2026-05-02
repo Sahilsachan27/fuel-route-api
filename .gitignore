@@ -1,0 +1,23 @@
+# Python / Django
+__pycache__/
+*.py[cod]
+*$py.class
+*.log
+
+# Environments
+venv/
+env/
+.venv/
+.env/
+
+# Database
+db.sqlite3
+db.sqlite3-journal
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# VS Code / Editors
+.vscode/
+.idea/
